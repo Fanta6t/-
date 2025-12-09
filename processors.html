@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Процессоры - PCComponents</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">PCComponents</a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <form class="search-form">
+                        <input type="text" placeholder="Поиск процессоров...">
+                    </form>
+                    <a href="cart.html" class="cart-btn">
+                        Корзина <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки -->
+    <div class="container breadcrumbs">
+        <a href="index.html">Главная</a> > 
+        <span>Процессоры</span>
+    </div>
+
+    <!-- Список процессоров -->
+    <section class="container">
+        <div class="processors-page" style="background-color: white; border-radius: 8px; padding: 30px; margin-bottom: 40px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);">
+            <h1 style="font-size: 32px; margin-bottom: 30px; color: #2c3e50;">Процессоры</h1>
+            
+            <!-- Фильтры -->
+            <div class="filters" style="margin-bottom: 30px; padding: 20px; background-color: #f9f9f9; border-radius: 8px;">
+                <h3 style="margin-bottom: 15px;">Фильтры</h3>
+                <div style="display: flex; flex-wrap: wrap; gap: 20px;">
+                    <div>
+                        <label style="display: block; margin-bottom: 5px; font-weight: bold;">Производитель:</label>
+                        <select style="padding: 8px; border-radius: 4px; border: 1px solid #ddd;">
+                            <option value="all">Все</option>
+                            <option value="amd">AMD</option>
+                            <option value="intel">Intel</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label style="display: block; margin-bottom: 5px; font-weight: bold;">Сокет:</label>
+                        <select style="padding: 8px; border-radius: 4px; border: 1px solid #ddd;">
+                            <option value="all">Все</option>
+                            <option value="am5">AM5</option>
+                            <option value="lga1700">LGA 1700</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label style="display: block; margin-bottom: 5px; font-weight: bold;">Цена:</label>
+                        <select style="padding: 8px; border-radius: 4px; border: 1px solid #ddd;">
+                            <option value="all">Все</option>
+                            <option value="low">До 20 000 ₽</option>
+                            <option value="mid">20 000 - 50 000 ₽</option>
+                            <option value="high">От 50 000 ₽</option>
+                        </select>
+                    </div>
+                    <div style="align-self: flex-end;">
+                        <button class="btn" style="padding: 8px 20px;">Применить</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Список процессоров -->
+            <div class="processors-list">
+                <!-- Процессор 1 -->
+                <div class="processor-item" style="display: flex; padding: 20px; border-bottom: 1px solid #eee; align-items: center;">
+                    <div class="processor-image" style="width: 150px; height: 150px; background-color: #f1f1f1; display: flex; justify-content: center; align-items: center; border-radius: 8px; margin-right: 20px;">
+                        <img src="https://ir.ozone.ru/s3/multimedia-1-m/wc1000/7475107126.jpg" alt="AMD Ryzen 7 9800X3D" width="120" height="120">
+                    </div>
+                    <div class="processor-info" style="flex: 1;">
+                        <h3 style="font-size: 20px; margin-bottom: 10px;">
+                            <a href="product-amd.html" style="color: #2c3e50; text-decoration: none;">AMD Ryzen 7 9800X3D</a>
+                        </h3>
+                        <div class="processor-specs" style="margin-bottom: 10px; color: #666;">
+                            <span>Сокет: AM5</span> | 
+                            <span>Ядра: 8</span> | 
+                            <span>Потоки: 16</span> | 
+                            <span>Частота: до 5.0 GHz</span> | 
+                            <span>Кэш L3: 96 MB</span>
+                        </div>
+                        <div class="processor-description" style="margin-bottom: 15px;">
+                            <p>Флагманский процессор с технологией 3D V-Cache для максимальной производительности в играх</p>
+                        </div>
+                        <div class="processor-price" style="font-size: 24px; color: #00ff15; font-weight: bold;">
+                            45 999 ₽
+                        </div>
+                    </div>
+                    <div class="processor-actions">
+                        <button class="btn add-to-cart" data-id="1">В корзину</button>
+                    </div>
+                </div>
+
+                <!-- Процессор 2 -->
+                <div class="processor-item" style="display: flex; padding: 20px; border-bottom: 1px solid #eee; align-items: center;">
+                    <div class="processor-image" style="width: 150px; height: 150px; background-color: #f1f1f1; display: flex; justify-content: center; align-items: center; border-radius: 8px; margin-right: 20px;">
+                        <img src="https://ir.ozone.ru/s3/multimedia-1-b/wc1000/8074028531.jpg" alt="Intel Core i9-14900K" width="120" height="120">
+                    </div>
+                    <div class="processor-info" style="flex: 1;">
+                        <h3 style="font-size: 20px; margin-bottom: 10px;">
+                            <a href="#" style="color: #2c3e50; text-decoration: none;">Intel Core i9-14900K</a>
+                        </h3>
+                        <div class="processor-specs" style="margin-bottom: 10px; color: #666;">
+                            <span>Сокет: LGA 1700</span> | 
+                            <span>Ядра: 24 (8P+16E)</span> | 
+                            <span>Потоки: 32</span> | 
+                            <span>Частота: до 6.0 GHz</span> | 
+                            <span>Кэш L3: 36 MB</span>
+                        </div>
+                        <div class="processor-description" style="margin-bottom: 15px;">
+                            <p>Мощный процессор для игр и профессиональных задач с максимальной частотой</p>
+                        </div>
+                        <div class="processor-price" style="font-size: 24px; color: #00ff15; font-weight: bold;">
+                            52 999 ₽
+                        </div>
+                    </div>
+                    <div class="processor-actions">
+                        <button class="btn add-to-cart" data-id="2">В корзину</button>
+                    </div>
+                </div>
+
+                <!-- Процессор 3 -->
+                <div class="processor-item" style="display: flex; padding: 20px; border-bottom: 1px solid #eee; align-items: center;">
+                    <div class="processor-image" style="width: 150px; height: 150px; background-color: #f1f1f1; display: flex; justify-content: center; align-items: center; border-radius: 8px; margin-right: 20px;">
+                        <img src="https://ir.ozone.ru/s3/multimedia-1-9/wc1000/7663214673.jpg" alt="AMD Ryzen 5 7600X" width="120" height="120">
+                    </div>
+                    <div class="processor-info" style="flex: 1;">
+                        <h3 style="font-size: 20px; margin-bottom: 10px;">
+                            <a href="#" style="color: #2c3e50; text-decoration: none;">AMD Ryzen 5 7600X</a>
+                        </h3>
+                        <div class="processor-specs" style="margin-bottom: 10px; color: #666;">
+                            <span>Сокет: AM5</span> | 
+                            <span>Ядра: 6</span> | 
+                            <span>Потоки: 12</span> | 
+                            <span>Частота: до 5.3 GHz</span> | 
+                            <span>Кэш L3: 32 MB</span>
+                        </div>
+                        <div class="processor-description" style="margin-bottom: 15px;">
+                            <p>Отличный процессор для игр начального и среднего уровня по доступной цене</p>
+                        </div>
+                        <div class="processor-price" style="font-size: 24px; color: #00ff15; font-weight: bold;">
+                            24 999 ₽
+                        </div>
+                    </div>
+                    <div class="processor-actions">
+                        <button class="btn add-to-cart" data-id="3">В корзину</button>
+                    </div>
+                </div>
+
+                <!-- Процессор 4 -->
+                <div class="processor-item" style="display: flex; padding: 20px; border-bottom: 1px solid #eee; align-items: center;">
+                    <div class="processor-image" style="width: 150px; height: 150px; background-color: #f1f1f1; display: flex; justify-content: center; align-items: center; border-radius: 8px; margin-right: 20px;">
+                        <img src="https://ir.ozone.ru/s3/multimedia-1-f/wc1000/7039691727.jpg" alt="Intel Core i5-14600K" width="120" height="120">
+                    </div>
+                    <div class="processor-info" style="flex: 1;">
+                        <h3 style="font-size: 20px; margin-bottom: 10px;">
+                            <a href="#" style="color: #2c3e50; text-decoration: none;">Intel Core i5-14600K</a>
+                        </h3>
+                        <div class="processor-specs" style="margin-bottom: 10px; color: #666;">
+                            <span>Сокет: LGA 1700</span> | 
+                            <span>Ядра: 14 (6P+8E)</span> | 
+                            <span>Потоки: 20</span> | 
+                            <span>Частота: до 5.3 GHz</span> | 
+                            <span>Кэш L3: 24 MB</span>
+                        </div>
+                        <div class="processor-description" style="margin-bottom: 15px;">
+                            <p>Сбалансированный процессор для игр и рабочих задач с гибридной архитектурой</p>
+                        </div>
+                        <div class="processor-price" style="font-size: 24px; color: #00ff15; font-weight: bold;">
+                            29 999 ₽
+                        </div>
+                    </div>
+                    <div class="processor-actions">
+                        <button class="btn add-to-cart" data-id="4">В корзину</button>
+                    </div>
+                </div>
+
+                <!-- Процессор 5 -->
+                <div class="processor-item" style="display: flex; padding: 20px; border-bottom: 1px solid #eee; align-items: center;">
+                    <div class="processor-image" style="width: 150px; height: 150px; background-color: #f1f1f1; display: flex; justify-content: center; align-items: center; border-radius: 8px; margin-right: 20px;">
+                        <img src="https://ir.ozone.ru/s3/multimedia-1-m/wc1000/7663214614.jpg" alt="AMD Ryzen 9 7950X" width="120" height="120">
+                    </div>
+                    <div class="processor-info" style="flex: 1;">
+                        <h3 style="font-size: 20px; margin-bottom: 10px;">
+                            <a href="#" style="color: #2c3e50; text-decoration: none;">AMD Ryzen 9 7950X</a>
+                        </h3>
+                        <div class="processor-specs" style="margin-bottom: 10px; color: #666;">
+                            <span>Сокет: AM5</span> | 
+                            <span>Ядра: 16</span> | 
+                            <span>Потоки: 32</span> | 
+                            <span>Частота: до 5.7 GHz</span> | 
+                            <span>Кэш L3: 64 MB</span>
+                        </div>
+                        <div class="processor-description" style="margin-bottom: 15px;">
+                            <p>Процессор для профессиональных рабочих станций и требовательных игр</p>
+                        </div>
+                        <div class="processor-price" style="font-size: 24px; color: #00ff15; font-weight: bold;">
+                            61 999 ₽
+                        </div>
+                    </div>
+                    <div class="processor-actions">
+                        <button class="btn add-to-cart" data-id="5">В корзину</button>
+                    </div>
+                </div>
+
+            <!-- Пагинация -->
+            <div class="pagination" style="display: flex; justify-content: center; margin-top: 30px; gap: 10px;">
+                <button class="btn" style="padding: 8px 15px;">← Назад</button>
+                <button class="btn" style="background-color: #ddd; color: #333; padding: 8px 15px;">1</button>
+                <button class="btn" style="background-color: #ddd; color: #333; padding: 8px 15px;">2</button>
+                <button class="btn" style="background-color: #ddd; color: #333; padding: 8px 15px;">3</button>
+                <button class="btn" style="background-color: #ddd; color: #333; padding: 8px 15px;">4</button>
+                <button class="btn" style="padding: 8px 15px;">Вперед →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>Телефон: +7 (999) 999-99-99</li>
+                        <li>Email: pccomponents@gmail.com</li>
+                        <li>Адрес: г. Москва, ул. Компьютерная, 15</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Категории</h3>
+                    <ul>
+                        <li><a href="processors.html">Процессоры</a></li>
+                        <li><a href="#">Видеокарты</a></li>
+                        <li><a href="#">Материнские платы</a></li>
+                        <li><a href="#">Оперативная память</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Информация</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><a href="cart.html">Корзина</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 PCComponents. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCartCount();
+            
+            // Данные процессоров
+            const processors = {
+                1: { id: 'amd-ryzen-9800x3d', name: 'AMD Ryzen 7 9800X3D', price: 45999, image: 'https://ir.ozone.ru/s3/multimedia-1-m/wc1000/7475107126.jpg' },
+                2: { id: 'intel-i9-14900k', name: 'Intel Core i9-14900K', price: 52999, image: 'https://ir.ozone.ru/s3/multimedia-1-5/wc1000/7244615563.jpg' },
+                3: { id: 'amd-ryzen-7600x', name: 'AMD Ryzen 5 7600X', price: 24999, image: 'https://ir.ozone.ru/s3/multimedia-2-c/wc1000/7208550693.jpg' },
+                4: { id: 'intel-i5-14600k', name: 'Intel Core i5-14600K', price: 29999, image: 'https://ir.ozone.ru/s3/multimedia-2-3/wc1000/7204787154.jpg' },
+                5: { id: 'amd-ryzen-7950x', name: 'AMD Ryzen 9 7950X', price: 61999, image: 'https://ir.ozone.ru/s3/multimedia-1-9/wc1000/7188599240.jpg' }
+            };
+            
+            // Обработка добавления в корзину
+            document.querySelectorAll('.add-to-cart').forEach(button => {
+                button.addEventListener('click', function() {
+                    const processorId = this.getAttribute('data-id');
+                    const processor = processors[processorId];
+                    
+                    let cart = JSON.parse(localStorage.getItem('cart')) || [];
+                    let existingItem = cart.find(item => item.id === processor.id);
+                    
+                    if (existingItem) {
+                        existingItem.quantity++;
+                    } else {
+                        cart.push({
+                            id: processor.id,
+                            name: processor.name,
+                            price: processor.price,
+                            image: processor.image,
+                            quantity: 1
+                        });
+                    }
+                    
+                    localStorage.setItem('cart', JSON.stringify(cart));
+                    updateCartCount();
+                    alert(`Процессор ${processor.name} добавлен в корзину!`);
+                });
+            });
+            
+            // Обработка фильтров
+            const filterBtn = document.querySelector('.filters .btn');
+            filterBtn.addEventListener('click', function() {
+                alert('Фильтры применены!');
+                // Здесь обычно была бы логика фильтрации
+            });
+            
+            // Обработка пагинации
+            document.querySelectorAll('.pagination .btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    if (this.textContent.includes('Назад') || this.textContent.includes('Вперед')) {
+                        alert('Переход на другую страницу');
+                    }
+                });
+            });
+        });
+
+        function updateCartCount() {
+            const cartCountElements = document.querySelectorAll('.cart-count');
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            let count = cart.reduce((total, item) => total + item.quantity, 0);
+            cartCountElements.forEach(element => {
+                element.textContent = count;
+            });
+        }
+    </script>
+</body>
+</html>

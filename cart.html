@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Корзина - PCComponents</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">PCComponents</a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <form class="search-form">
+                        <input type="text" placeholder="Поиск товаров...">
+                    </form>
+                    <a href="cart.html" class="cart-btn">
+                        Корзина <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки -->
+    <div class="container breadcrumbs">
+        <a href="index.html">Главная</a> > 
+        <span>Корзина</span>
+    </div>
+
+    <!-- Содержимое корзины -->
+    <section class="container">
+        <div class="cart-page">
+            <h1 class="cart-title">Корзина покупок</h1>
+            
+            <div id="cart-content">
+                <!-- Товары будут добавляться динамически -->
+            </div>
+            
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Товары:</span>
+                    <span id="subtotal">0 ₽</span>
+                </div>
+                <div class="summary-row">
+                    <span>Доставка:</span>
+                    <span>Бесплатно</span>
+                </div>
+                <div class="summary-row summary-total">
+                    <span>Итого:</span>
+                    <span id="total">0 ₽</span>
+                </div>
+                
+                <a href="#" class="btn" style="width: 100%; margin-top: 20px;">Оформить заказ</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>Телефон: +7 (999) 999-99-99</li>
+                        <li>Email: pccomponents@gmail.com</li>
+                        <li>Адрес: г. Москва, ул. Компьютерная, 15</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Информация</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><a href="cart.html">Корзина</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 PCComponents. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            loadCart();
+            updateCartCount();
+        });
+
+        function loadCart() {
+            const cartContent = document.getElementById('cart-content');
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            
+            if (cart.length === 0) {
+                cartContent.innerHTML = `
+                    <div class="cart-empty">
+                        <h2>Ваша корзина пуста</h2>
+                        <p>Добавьте товары из каталога</p>
+                        <a href="index.html" class="btn">Перейти в каталог</a>
+                    </div>
+                `;
+                document.getElementById('subtotal').textContent = '0 ₽';
+                document.getElementById('total').textContent = '0 ₽';
+                return;
+            }
+            
+            let cartHTML = '<div class="cart-items">';
+            let subtotal = 0;
+            
+            cart.forEach((item, index) => {
+                const itemTotal = item.price * item.quantity;
+                subtotal += itemTotal;
+                
+                cartHTML += `
+                    <div class="cart-item" data-index="${index}">
+                        <div class="cart-item-image">
+                            <img src="${item.image}" alt="${item.name}" width="80" height="80">
+                        </div>
+                        <div class="cart-item-info">
+                            <h3 class="cart-item-title">${item.name}</h3>
+                            <div class="cart-item-price">${item.price.toLocaleString()} ₽</div>
+                        </div>
+                        <div class="cart-item-quantity">
+                            <button class="quantity-btn minus-btn">-</button>
+                            <input type="text" class="quantity-input" value="${item.quantity}" readonly>
+                            <button class="quantity-btn plus-btn">+</button>
+                        </div>
+                        <div class="cart-item-total">
+                            <strong>${itemTotal.toLocaleString()} ₽</strong>
+                        </div>
+                        <button class="btn remove-btn" style="margin-left: 20px;">Удалить</button>
+                    </div>
+                `;
+            });
+            
+            cartHTML += '</div>';
+            cartContent.innerHTML = cartHTML;
+            
+            // Обновляем итоги
+            document.getElementById('subtotal').textContent = subtotal.toLocaleString() + ' ₽';
+            document.getElementById('total').textContent = subtotal.toLocaleString() + ' ₽';
+            
+            // Добавляем обработчики событий
+            document.querySelectorAll('.plus-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const index = this.closest('.cart-item').dataset.index;
+                    updateQuantity(index, 1);
+                });
+            });
+            
+            document.querySelectorAll('.minus-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const index = this.closest('.cart-item').dataset.index;
+                    updateQuantity(index, -1);
+                });
+            });
+            
+            document.querySelectorAll('.remove-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const index = this.closest('.cart-item').dataset.index;
+                    removeFromCart(index);
+                });
+            });
+        }
+
+        function updateQuantity(index, change) {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart[index].quantity += change;
+            
+            if (cart[index].quantity <= 0) {
+                cart.splice(index, 1);
+            }
+            
+            localStorage.setItem('cart', JSON.stringify(cart));
+            loadCart();
+            updateCartCount();
+        }
+
+        function removeFromCart(index) {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart.splice(index, 1);
+            localStorage.setItem('cart', JSON.stringify(cart));
+            loadCart();
+            updateCartCount();
+        }
+
+        function updateCartCount() {
+            const cartCountElements = document.querySelectorAll('.cart-count');
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            let count = cart.reduce((total, item) => total + item.quantity, 0);
+            cartCountElements.forEach(element => {
+                element.textContent = count;
+            });
+        }
+    </script>
+</body>
+</html>

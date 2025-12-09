@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PCComponents - Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">PCComponents</a>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <form class="search-form">
+                        <input type="text" placeholder="Поиск товаров...">
+                    </form>
+                    <a href="cart.html" class="cart-btn">
+                        Корзина <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Баннер -->
+    <section class="banner">
+        <div class="container">
+            <h1>Лучшие компьютерные комплектующие</h1>
+            <p>Высокое качество, гарантия и быстрая доставка</p>
+            <a href="#categories" class="btn">Смотреть каталог</a>
+        </div>
+    </section>
+
+    <!-- Категории -->
+    <section class="container" id="categories">
+        <h2 class="section-title">Категории товаров</h2>
+        <div class="categories">
+            <!-- Процессоры - ССЫЛКА на страницу процессоров -->
+            <a href="processors.html" class="category-card">
+                <div class="category-img">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2432/2432574.png" alt="CPU Tower" width="150" height="150">
+                </div>
+                <div class="category-info">
+                    <h3>Процессоры</h3>
+                    <p>Все модели процессоров →</p>
+                </div>
+            </a>
+            
+            <!-- Видеокарты -->
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3849/3849880.png" alt="Video Card" width="160" height="160">
+                </div>
+                <div class="category-info">
+                    <h3>Видеокарты</h3>
+                    <p>Скоро в продаже</p>
+                </div>
+            </div>
+            
+            <!-- Материнские платы -->
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://cdn-icons-png.flaticon.com/512/5921/5921796.png" alt="Motherboard" width="150" height="150">
+                </div>
+                <div class="category-info">
+                    <h3>Материнские платы</h3>
+                    <p>Скоро в продаже</p>
+                </div>
+            </div>
+            
+            <!-- Оперативная память -->
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://cdn-icons-png.flaticon.com/512/707/707577.png" alt="RAM Memory" width="160" height="160">
+                </div>
+                <div class="category-info">
+                    <h3>Оперативная память</h3>
+                    <p>Скоро в продаже</p>
+                </div>
+            </div>
+            
+            <!-- Жесткие диски -->
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1606/1606079.png" alt="Hard Disk" width="140" height="140">
+                </div>
+                <div class="category-info">
+                    <h3>Жесткие диски</h3>
+                    <p>Скоро в продаже</p>
+                </div>
+            </div>
+            
+            <!-- Системы охлаждения -->
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1692/1692786.png" alt="Cooling Fan" width="140" height="140">
+                </div>
+                <div class="category-info">
+                    <h3>Системы охлаждения</h3>
+                    <p>Скоро в продаже</p>
+                </div>
+            </div>
+            
+            <!-- Блоки питания -->
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://cdn-icons-png.flaticon.com/512/15278/15278749.png" alt="Power Supply" width="160" height="160">
+                </div>
+                <div class="category-info">
+                    <h3>Блоки питания</h3>
+                    <p>Скоро в продаже</p>
+                </div>
+            </div>
+            
+            <!-- Корпуса -->
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="https://cdn-icons-png.flaticon.com/512/5103/5103622.png" alt="PC Case" width="140" height="140">
+                </div>
+                <div class="category-info">
+                    <h3>Корпуса</h3>
+                    <p>Скоро в продаже</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Популярные товары -->
+    <section class="container">
+        <h2 class="section-title">Популярные товары</h2>
+        <div class="products">
+            <!-- AMD Ryzen - ССЫЛКА на страницу товара -->
+            <a href="product-amd.html" class="product-card">
+                <div class="product-img">
+                    <img src="https://ir.ozone.ru/s3/multimedia-1-m/wc1000/7475107126.jpg" alt="AMD Ryzen" width="180" height="180">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">AMD Ryzen 7 9800X3D</h3>
+                    <div class="product-price">45 999 ₽</div>
+                    <div class="product-category" style="color: #666; font-size: 14px; margin-bottom: 10px;">Процессор</div>
+                    <div class="product-actions">
+                        <button class="btn add-to-cart-btn" data-id="amd-ryzen-9800x3d">В корзину</button>
+                    </div>
+                </div>
+            </a>
+            
+            <!-- NVIDIA RTX 4070 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://ir.ozone.ru/s3/multimedia-1-6/wc1000/7155764742.jpg" alt="RTX 4070" width="180" height="180">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">NVIDIA GeForce RTX 4070</h3>
+                    <div class="product-price">65 499 ₽</div>
+                    <div class="product-category" style="color: #666; font-size: 14px; margin-bottom: 10px;">Видеокарта</div>
+                    <div class="product-actions">
+                        <button class="btn add-to-cart-btn" data-id="nvidia-rtx-4070">В корзину</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Kingston RAM -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://ir.ozone.ru/s3/multimedia-1-h/wc1000/7522643537.jpg" alt="Оперативная память" width="180" height="180">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">DDR4 32GB Kingston</h3>
+                    <div class="product-price">8 799 ₽</div>
+                    <div class="product-category" style="color: #666; font-size: 14px; margin-bottom: 10px;">Оперативная память</div>
+                    <div class="product-actions">
+                        <button class="btn add-to-cart-btn" data-id="kingston-ddr4">В корзину</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Samsung SSD -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://ir.ozone.ru/s3/multimedia-1-r/wc1000/7955278299.jpg" alt="SSD Samsung" width="180" height="180">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-title">Samsung 970 EVO Plus 1TB</h3>
+                    <div class="product-price">9 299 ₽</div>
+                    <div class="product-category" style="color: #666; font-size: 14px; margin-bottom: 10px;">SSD накопитель</div>
+                    <div class="product-actions">
+                        <button class="btn add-to-cart-btn" data-id="samsung-ssd">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!-- Преимущества -->
+    <section class="advantages">
+        <div class="container">
+            <h2 class="section-title">Наши преимущества</h2>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">🚚</div>
+                    <h3>Быстрая доставка</h3>
+                    <p>Доставка по всей России от 10 дней</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🔒</div>
+                    <h3>Гарантия качества</h3>
+                    <p>Гарантия на все товары до 2 лет</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">💯</div>
+                    <h3>Оригинальная продукция</h3>
+                    <p>Только оригинальные комплектующие</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon">🛠️</div>
+                    <h3>Техническая поддержка</h3>
+                    <p>Помощь в подборе и консультации</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul>
+                        <li>Телефон: +7 (999) 999-99-99</li>
+                        <li>Email: pccomponents@gmail.com</li>
+                        <li>Адрес: г. Москва, ул. Компьютерная, 15</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Категории</h3>
+                    <ul>
+                        <li><a href="processors.html">Процессоры</a></li>
+                        <li><a href="#">Видеокарты</a></li>
+                        <li><a href="#">Материнские платы</a></li>
+                        <li><a href="#">Оперативная память</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Информация</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="contacts.html">Контакты</a></li>
+                        <li><a href="cart.html">Корзина</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 PCComponents. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCartCount();
+            
+            // Обработка добавления в корзину на главной
+            const addToCartButtons = document.querySelectorAll('.add-to-cart-btn');
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    
+                    const productId = this.getAttribute('data-id');
+                    const productCard = this.closest('.product-card');
+                    const productName = productCard.querySelector('.product-title').textContent;
+                    const productPrice = parseInt(productCard.querySelector('.product-price').textContent.replace(/\D/g, ''));
+                    const productImage = productCard.querySelector('img').src;
+                    
+                    addToCart({
+                        id: productId,
+                        name: productName,
+                        price: productPrice,
+                        image: productImage
+                    });
+                });
+            });
+            
+            // Обработка клика по всей карточке товара (кроме кнопки)
+            document.querySelectorAll('.product-card').forEach(card => {
+                const link = card.getAttribute('href');
+                if (link) {
+                    card.addEventListener('click', function(e) {
+                        // Если кликнули на кнопку "В корзину", не переходим по ссылке
+                        if (e.target.closest('.add-to-cart-btn')) {
+                            return;
+                        }
+                        // Если кликнули на саму карточку - переходим по ссылке
+                        window.location.href = link;
+                    });
+                }
+            });
+        });
+
+        function addToCart(product) {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            let existingItem = cart.find(item => item.id === product.id);
+            
+            if (existingItem) {
+                existingItem.quantity++;
+            } else {
+                cart.push({
+                    id: product.id,
+                    name: product.name,
+                    price: product.price,
+                    image: product.image,
+                    quantity: 1
+                });
+            }
+            
+            localStorage.setItem('cart', JSON.stringify(cart));
+            updateCartCount();
+            alert(`Товар "${product.name}" добавлен в корзину!`);
+        }
+
+        function updateCartCount() {
+            const cartCountElements = document.querySelectorAll('.cart-count');
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            let count = cart.reduce((total, item) => total + item.quantity, 0);
+            cartCountElements.forEach(element => {
+                element.textContent = count;
+            });
+        }
+    </script>
+</body>
+</html>
